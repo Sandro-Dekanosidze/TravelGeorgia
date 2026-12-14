@@ -144,7 +144,7 @@ function closeMapModal() {
   }
 }
 
-// ევენთები
+
 [searchInput, regionSelect, difficultySelect, seasonSelect].forEach((el) =>
   el.addEventListener("input", render)
 );
